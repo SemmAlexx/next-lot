@@ -759,9 +759,12 @@ function App() {
                           onChange={(e) => setSearch(e.target.value)}
                         />
                       </label>
-                      <label>
-                        <span className="sr-only">Filter supplier</span>
+                      <div>
+                        <label className="sr-only" htmlFor="supplier-filter">
+                          Filter supplier
+                        </label>
                         <select
+                          id="supplier-filter"
                           value={supplier}
                           onChange={(e) => setSupplier(e.target.value)}
                         >
@@ -772,7 +775,7 @@ function App() {
                             </option>
                           ))}
                         </select>
-                      </label>
+                      </div>
                       <span className="quiet results-count">
                         {visible.length} of {products.length}
                       </span>

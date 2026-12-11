@@ -133,6 +133,9 @@
     "source-room.png": "c224a3f721d5012ebd3523b5feba1cadc1803eefe1b61a29407bb091521ecb89",
     "mobile-desk.png": "b0d2897545f5c5a660a27dc446994c9ae84735dfdafcfc2e74c13dab32064b16",
     "decision-evidence.png": "c5a40aa0293d8132017c12041bcfeb2920ecfacef546f784d1e48497816b14e8",
-    "data-hold.png": "b6279b5a2cca24ab0b8c9b15096b9ce1dcf23f895dc34ce76d07f1c17c79496d"
-  }
+    "data-hold.png": "b6279b5a2cca24ab0b8c9b15096b9ce1dcf23f895dc34ce76d07f1c17c79496d",
+    "../preview.png": "2b27417c6769ba237526d58b9bbe79c873cb3e2a50906aa5b59738babd3b00ac"
+  },
+  "explicitSupplierFilterLabelVerified": true,
+  "supplierFilterNativeResults": 2
 }
