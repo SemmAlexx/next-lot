@@ -306,6 +306,19 @@ test("replacing a source blocks stale approvals and a new calculation restores c
   ).toBeEnabled();
 });
 
+test("cent budgets use whole minor units without floating-point rejection", async ({
+  page,
+}) => {
+  await prepare(page);
+  await create(page, "0.29");
+  await expect(page.locator(".budget-caption")).toContainText(
+    "$0.29 unallocated from $0.29",
+  );
+  await expect(
+    page.getByRole("button", { name: "Approve proposal", exact: true }),
+  ).toBeDisabled();
+});
+
 for (const width of [320, 390, 768, 1440])
   test(`all four workspace views fit ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 1000 });

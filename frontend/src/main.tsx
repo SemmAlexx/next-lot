@@ -392,7 +392,7 @@ function App() {
     await action("Solving proposal", async () => {
       if (!dataset) return;
       const b = Number(budget);
-      if (!Number.isFinite(b) || b < 0 || Math.round(b * 100) !== b * 100)
+      if (!/^\d+(?:\.\d{1,2})?$/.test(budget.trim()) || !Number.isFinite(b))
         throw new Error(
           "Enter a non-negative budget with at most two decimal places.",
         );
