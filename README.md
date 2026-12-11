@@ -52,6 +52,8 @@ These are computed results on this fixture, not customer savings or evidence of 
 
 ## Verification
 
+The verified implementation passes **49 domain/workflow cases and 14 actual Chromium scenarios** in [the complete source run](https://github.com/SemmAlexx/next-lot/actions/runs/48846888157). The [release evidence](docs/RELEASE_VERIFICATION.json) records scope, and [native checks](docs/NATIVE_VERIFICATION.json) record the actual approved sample, restart and responsive results.
+
 The local domain and workflow suite currently passes **49 cases**, including 15 exhaustive small-instance solver comparisons, causal leakage checks, receipt timing, stale-input rejection, concurrent approval, atomic import, spreadsheet-formula neutralization and persisted evidence. Actual native-browser review and a real process restart were also checked. The repository's **Source checks** workflow runs the complete browser suite, including three actual file uploads and real downloads.
 
 ```bash
