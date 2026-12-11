@@ -1,0 +1,16 @@
+import { execFileSync } from 'node:child_process';
+import { cpSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const out=resolve(root,'.artifacts/showcase-site');
+execFileSync('npm',['run','build','--','--base','./','--outDir',out],{cwd:resolve(root,'frontend'),env:{...process.env,VITE_PUBLIC_SHOWCASE:'true'},stdio:'inherit'});
+cpSync(resolve(root,'showcase'),out,{recursive:true});
+cpSync(resolve(root,'THIRD_PARTY_NOTICES.txt'),resolve(out,'THIRD_PARTY_NOTICES.txt'));
+cpSync(resolve(root,'LICENSE'),resolve(out,'LICENSE'));
+mkdirSync(resolve(out,'fixtures'),{recursive:true});
+cpSync(resolve(root,'fixtures'),resolve(out,'fixtures'),{recursive:true});
+writeFileSync(resolve(out,'.nojekyll'),'');
+const snapshot=JSON.parse(readFileSync(resolve(out,'snapshot.json'),'utf8'));
+if(snapshot.plan.state!=='approved'||!snapshot.plan.source_is_current)throw new Error('Showcase must use an actual approved current sample.');
+console.log('Built read-only approved-sample walkthrough. No backend is hosted.');

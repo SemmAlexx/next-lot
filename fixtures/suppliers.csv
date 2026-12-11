@@ -1,0 +1,4 @@
+supplier_id,name,min_order_cents,freight_cents
+NORTH,Northline Works,35000,2800
+FORM,Form & Field,24000,1800
+WELL,Wellmade Studio,18000,2200

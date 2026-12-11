@@ -1,0 +1,9 @@
+sku,name,supplier_id,on_hand,on_order,arrival_date,lead_days,pack_size,min_order,unit_cost_cents,unit_margin_cents
+FLD-01,Pour-over kettle,NORTH,38,24,2026-12-20,18,6,12,2400,2800
+FLD-02,Stoneware mug,FORM,54,0,,10,12,24,650,1350
+FLD-03,Linen table runner,FORM,22,0,,14,8,16,1100,1900
+FLD-04,Oak serving board,NORTH,14,12,2026-12-17,21,4,8,1800,2200
+FLD-05,Replacement filter,WELL,12,0,,7,10,20,280,520
+FLD-06,Glass carafe,WELL,42,0,,12,6,12,1400,2100
+FLD-07,Ribbed storage jar,FORM,5,0,,14,12,24,800,1400
+FLD-08,Travel tumbler · new,NORTH,18,0,,21,6,12,1600,2400

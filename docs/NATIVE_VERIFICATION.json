@@ -1,0 +1,138 @@
+{
+  "scope": "Original synthetic native-browser workflow; no supplier communication",
+  "sourceFingerprint": "22e373b8af45d54df065b562b3d9d3a2c86b156b3059d0f0a51825fbc07b58bd",
+  "planId": "NL-DA616B48",
+  "state": "approved",
+  "revision": 3,
+  "budgetCents": 240000,
+  "solverProposalCents": 239400,
+  "approvedProposalCents": 236600,
+  "freightCents": 6800,
+  "observedEvents": 3,
+  "invalidCasePackRefused": true,
+  "approvalWithoutReviewNoteDisabled": true,
+  "fullApprovedSnapshotAndEventChainUnchangedAcrossActualProcessRestart": true,
+  "responsiveViews": [
+    {
+      "width": 320,
+      "view": "Buying desk",
+      "document": 320,
+      "overflow": false,
+      "viewport": 320
+    },
+    {
+      "width": 320,
+      "view": "Source room",
+      "document": 320,
+      "overflow": false,
+      "viewport": 320
+    },
+    {
+      "width": 320,
+      "view": "Plan journal",
+      "document": 320,
+      "overflow": false,
+      "viewport": 320
+    },
+    {
+      "width": 320,
+      "view": "How it works",
+      "document": 320,
+      "overflow": false,
+      "viewport": 320
+    },
+    {
+      "width": 390,
+      "view": "Buying desk",
+      "document": 390,
+      "overflow": false,
+      "viewport": 390
+    },
+    {
+      "width": 390,
+      "view": "Source room",
+      "document": 390,
+      "overflow": false,
+      "viewport": 390
+    },
+    {
+      "width": 390,
+      "view": "Plan journal",
+      "document": 390,
+      "overflow": false,
+      "viewport": 390
+    },
+    {
+      "width": 390,
+      "view": "How it works",
+      "document": 390,
+      "overflow": false,
+      "viewport": 390
+    },
+    {
+      "width": 768,
+      "view": "Buying desk",
+      "document": 768,
+      "overflow": false,
+      "viewport": 768
+    },
+    {
+      "width": 768,
+      "view": "Source room",
+      "document": 768,
+      "overflow": false,
+      "viewport": 768
+    },
+    {
+      "width": 768,
+      "view": "Plan journal",
+      "document": 768,
+      "overflow": false,
+      "viewport": 768
+    },
+    {
+      "width": 768,
+      "view": "How it works",
+      "document": 768,
+      "overflow": false,
+      "viewport": 768
+    },
+    {
+      "width": 1440,
+      "view": "Buying desk",
+      "document": 1440,
+      "overflow": false,
+      "viewport": 1440
+    },
+    {
+      "width": 1440,
+      "view": "Source room",
+      "document": 1440,
+      "overflow": false,
+      "viewport": 1440
+    },
+    {
+      "width": 1440,
+      "view": "Plan journal",
+      "document": 1440,
+      "overflow": false,
+      "viewport": 1440
+    },
+    {
+      "width": 1440,
+      "view": "How it works",
+      "document": 1440,
+      "overflow": false,
+      "viewport": 1440
+    }
+  ],
+  "browserErrorsAndWarnings": [],
+  "captures": {
+    "buying-desk.png": "453016ac240807c6b504e7971b04a01e972584df51df096a68938831c55d7128",
+    "plan-journal.png": "4daa3b2c35be7b356c70fb5140465f3383d10bb119efd662e01931eb1ee3c5a6",
+    "source-room.png": "c224a3f721d5012ebd3523b5feba1cadc1803eefe1b61a29407bb091521ecb89",
+    "mobile-desk.png": "b0d2897545f5c5a660a27dc446994c9ae84735dfdafcfc2e74c13dab32064b16",
+    "decision-evidence.png": "c5a40aa0293d8132017c12041bcfeb2920ecfacef546f784d1e48497816b14e8",
+    "data-hold.png": "b6279b5a2cca24ab0b8c9b15096b9ce1dcf23f895dc34ce76d07f1c17c79496d"
+  }
+}

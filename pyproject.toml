@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nextlot"
+version = "1.0.0"
+description = "A local purchasing desk with causal forecast comparisons and constrained replenishment proposals."
+requires-python = ">=3.13"
+license = "MIT"
+authors = [{name = "SemmAlexx"}]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.in"]}
+
+[tool.setuptools.packages.find]
+include = ["nextlot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
